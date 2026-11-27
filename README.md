@@ -25,3 +25,7 @@ El botón "Exportar render de esta vista" guarda un PNG de 3840 px de ancho desd
 ## Guardado en la nube
 
 Si el enlace lleva una clave después de `#` (16 caracteres o más), la distribución y las versiones se guardan en Firebase Realtime Database y se sincronizan en tiempo real entre todos los que abran ese mismo enlace. Sin clave, todo queda solo en el navegador. La clave no está en este repositorio.
+
+## Local 3 (borrador)
+
+`local3/index.html` es un borrador de prueba de una cafetería de 4,00 × 2,00 m, con paredes blancas y mobiliario negro. Solo las medidas son reales; puerta, ventana, altura y distribución son supuestos.
